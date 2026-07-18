@@ -1,0 +1,39 @@
+{
+  "name": "swantower-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "publish": "electron-builder --publish=always"
+  },
+  "devDependencies": {
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "electron-updater": "^6.3.0"
+  },
+  "build": {
+    "appId": "com.swantower.desktop",
+    "productName": "SwanTower",
+    "icon": "build/icon.icns",
+    "files": [
+      "main.js",
+      "preload.js",
+      "loading.html",
+      "src/**/*"
+    ],
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.business"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "fty245dgjz-droid",
+      "repo": "swantower-desktop"
+    }
+  }
+}
