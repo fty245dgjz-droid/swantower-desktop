@@ -1,0 +1,26 @@
+{
+  "name": "swantower-web-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SwanTower'ı tarayıcıdan, Google Authenticator (TOTP) 2FA korumalı olarak sunan web sunucusu",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "user": "node cli.js",
+    "test": "node --test --test-force-exit test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.4",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "http-proxy-middleware": "^3.0.11",
+    "memorystore": "^1.6.8",
+    "otplib": "^12.0.1",
+    "qrcode": "^1.5.4"
+  }
+}
